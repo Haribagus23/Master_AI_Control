@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_desc">AI Gesture Control Service allowing hand gestures to control screen scrolling.</string>
+</resources>
